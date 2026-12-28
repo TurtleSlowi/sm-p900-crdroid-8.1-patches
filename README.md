@@ -30,7 +30,10 @@ Full source code of `/system/app/SPenOnly/SPenOnly.apk` (~14 KB, **zero Android 
 - `06_surfaceflinger_hwc1.sh` — `SurfaceFlinger_hwc1.cpp` sync/screenshot fix.
 - `07_kernel_mali_and_defconfig.sh`, `08_kernel_spen_palm_rejection.sh`, `09_kernel_spen_gpu_boost.sh`, `10_kernel_input_booster.sh` — Kernel patch scripts (already committed to the GPLv2 kernel repo above).
 
-## Transparency & License
-- Kernel patches follow **GPLv2** (matching the Linux kernel).
-- AOSP/LineageOS HAL & framework patches follow **Apache License 2.0**.
-- `SPenOnly` app & `rootdir` scripts are open-source under **MIT / Apache 2.0** — feel free to audit, reuse, or adapt for other Exynos 5420 devices!
+## Transparency & AI Disclosure
+This project was engineered, compiled, and tested directly on real SM-P900 hardware by **TurtleSlowi**, with the assistance of **Antigravity (Google DeepMind's agentic AI coding assistant, powered by Gemini)** for log diagnosis, kernel/HAL/OMX/display debugging, performance tuning, and the `S-Pen Only` companion app.
+
+## License & Mandatory Attribution
+- **Original work (`apps/SPenOnly/`, `rootdir/`, `apply_all_patches.sh`):** Licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+- **Mandatory Attribution & AI Disclosure (GPLv3 Section 7(b) / Apache 2.0 Section 4(d)):** Anyone using, forking, modifying, or bundling code/scripts from this repository **must** preserve [NOTICE](NOTICE), credit **TurtleSlowi** with a link to this repository, and retain the **AI-assisted development disclosure** crediting Antigravity (Google DeepMind / Gemini).
+- **Upstream patch licenses:** Kernel patches (`patches/07`–`10`) remain under **GPLv2**; AOSP/LineageOS HAL & framework patches (`patches/01`–`06`) remain under **Apache License 2.0** (both also require preserving author copyright and attribution).

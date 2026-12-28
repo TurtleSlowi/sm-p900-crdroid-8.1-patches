@@ -1,0 +1,26 @@
+SM-P900 (v1awifi) crDroid 4.7.2 Patches, Scripts & S-Pen Only App
+Copyright (c) 2026 TurtleSlowi
+Repository: https://github.com/TurtleSlowi/sm-p900-crdroid-8.1-patches
+
+MANDATORY ATTRIBUTION & TRANSPARENCY NOTICE
+(Preserved as a Required Legal Notice under GNU GPLv3 Section 7(b) and Apache 2.0 Section 4(d))
+
+1. Author Attribution:
+   Any redistribution, fork, derivative work, or custom ROM that incorporates
+   the "S-Pen Only" app (apps/SPenOnly/), rootdir/ scripts, apply_all_patches.sh,
+   or patches from this repository MUST retain this NOTICE file and provide clear
+   credit to TurtleSlowi with a link to:
+   https://github.com/TurtleSlowi/sm-p900-crdroid-8.1-patches
+
+2. AI-Assisted Development Disclosure:
+   This repository and its fixes/apps were engineered, built, and verified on real
+   SM-P900 hardware by TurtleSlowi with the assistance of Antigravity (Google DeepMind's
+   agentic AI coding assistant, powered by Gemini). Any redistribution or derivative work
+   based on this repository MUST preserve this AI-assisted development disclosure.
+
+3. Upstream Licenses:
+   - Original work in this repository (apps/SPenOnly/, rootdir/, apply_all_patches.sh):
+     Licensed under GNU General Public License v3.0 (see LICENSE) with the Section 7(b)
+     attribution & transparency notice above.
+   - Kernel patch scripts (patches/07..10): GNU General Public License v2.0 (GPLv2).
+   - AOSP / LineageOS HAL & framework patch scripts (patches/01..06): Apache License 2.0.
